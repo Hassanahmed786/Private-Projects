@@ -1,0 +1,57 @@
+/* Modern CSS Reset & Global Settings
+  This provides a better starting point for styling.
+*/
+
+:root {
+  /* Define base fonts and colors. MUI will override many of these, 
+     but it's good practice to have fallbacks. */
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark; /* Allows the browser to apply default dark/light mode styles */
+
+  /* Enables smooth transitions and font rendering */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Apply a natural box-sizing model to all elements.
+  This makes layout and sizing much more intuitive.
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Basic body styles. Remove default margin and set a min-height 
+  to ensure the body always fills the viewport.
+*/
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Let the ThemeProvider in App.js control the background color */
+}
+
+/*
+  Set a max-width for the root container to prevent content from
+  becoming too wide on large screens. Material-UI's <Container>
+  component also handles this, but this serves as a good fallback.
+*/
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Enable smooth scrolling for anchor links.
+*/
+html {
+  scroll-behavior: smooth;
+}
